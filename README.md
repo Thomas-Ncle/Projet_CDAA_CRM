@@ -1,34 +1,36 @@
-# Projet CDAA - Application CRM en QT
+# Application CRM en C++ / Qt
 
-## Auteurs  
-- NICOLLE Thomas  
-- BELASSEL Meryem  
+## Présentation
 
-## Description  
-Ce projet a pour objectif de concevoir et réaliser une application CRM en QT permettant d'interagir avec une base de données SQLite.  
+Application CRM réalisée dans le cadre du module de conception d’applications avancées en Licence 3 informatique. Elle permet de gérer les contacts, les interactions, les tâches associées et les données stockées localement avec SQLite.
 
-## Fonctionnalités  
-- Gestion des contacts (ajout, modification, suppression, tri)  
-- Gestion des interactions et des tâches associées (Todos)  
-- Export des données en JSON  
-- Recherche avancée (par nom, entreprise, date de création)  
-- Interface graphique intuitive avec tri et filtres  
-- Internationalisation (Français, Anglais, Arabe)  
+## Fonctionnalités
 
-## Base de données  
-Le projet utilise SQLite avec les tables suivantes :  
-- **Contact** : Stocke les informations des contacts  
-- **Interaction** : Contient les interactions liées aux contacts  
-- **Todo** : Liste des tâches associées  
-- **AssociationInteractionTodo** : Gère les relations entre interactions et tâches  
+- Gestion des contacts : ajout, modification, suppression et recherche
+- Suivi des interactions
+- Gestion des tâches associées aux contacts
+- Export des données au format JSON
+- Filtrage, tri et internationalisation
 
-## Installation et Compilation  
-### Prérequis  
-- Qt 5 ou supérieur  
-- SQLite  
+## Technologies
 
-### Compilation  
-1. Ouvrir un terminal et exécuter :  
-   ```bash
-   qmake CRM.pro
-   make
+- C++
+- Qt
+- SQLite
+- qmake
+
+## Compilation
+
+```bash
+qmake CRM.pro
+make
+```
+
+## Auteur
+
+- Thomas Nicolle
+- Meryem Belassel
+
+## Contexte
+
+Projet universitaire réalisé en Licence 3 informatique.
